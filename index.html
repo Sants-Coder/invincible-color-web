@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Color Web — Invencible Themes</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,57 +13,70 @@
   <main>
     <div class="card-central" role="region" aria-label="Galeria de temas">
 
-      <!-- top bar -->
-      <div class="top-bar">
-        <nav class="nav-bar" aria-label="Navegação principal">
-          <a href="#" tabindex="0">Início</a>
-          <a href="#" tabindex="0">Galeria</a>
-          <a href="#" tabindex="0">Temas</a>
-          <a href="#" tabindex="0">Contato</a>
-        </nav>
+      <div class="top-bar header-inline">
 
-        <div class="social-icons" aria-hidden="false">
-          <a href="https://github.com/Sants-Coder" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <p class="cta">
+          Clique em um Mark Grayson (Invencível)
+        </p>
+
+        <div class="social-icons">
+          <a href="https://github.com/Sants-Coder" target="_blank" aria-label="GitHub">
             <img src="img/github.png" alt="GitHub">
           </a>
-          <a href="https://www.linkedin.com/in/henrique-aguiar-269b89233/" target="_blank" rel="noopener noreferrer"
-            aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/henrique-aguiar-269b89233/" target="_blank" aria-label="LinkedIn">
             <img src="img/linkedin.png" alt="LinkedIn">
           </a>
         </div>
+
       </div>
 
-      <!-- carousel wrapper (fades + carousel) -->
       <div class="carousel-wrapper">
 
         <div class="carousel-fade carousel-fade-left" aria-hidden="true"></div>
         <div class="carousel-fade carousel-fade-right" aria-hidden="true"></div>
 
-        <div class="carousel" role="list" tabindex="0" aria-label="Carrossel de temas">
-          <!-- cada imagem usa data-tema com o nome da classe do tema correspondente -->
-          <img role="listitem" src="img/mark-classic.jpeg" data-tema="tema-classic" alt="Mark Classic">
-          <img role="listitem" src="img/mark-blue.jpeg" data-tema="tema-blue" alt="Mark Blue">
-          <img role="listitem" src="img/mark-no-goggles.jpeg" data-tema="tema-no-goggles" alt="Mark no goggles">
-          <img role="listitem" src="img/mark-long-hair.jpeg" data-tema="tema-hair" alt="Mark Long Hair">
-          <img role="listitem" src="img/mark-retro.jpeg" data-tema="tema-retro" alt="Mark Retro">
-          <img role="listitem" src="img/mark-classic-yellow.jpeg" data-tema="tema-classic-yellow"
-            alt="Mark Classic Yellow">
-          <img role="listitem" src="img/mark-sheisty.jpeg" data-tema="tema-sheisty" alt="Mark Sheisty">
-          <img role="listitem" src="img/mark-sinister.jpeg" data-tema="tema-sinister" alt="Mark Sinister">
-          <img role="listitem" src="img/mark-dark.jpeg" data-tema="tema-dark" alt="Mark Dark">
-          <img role="listitem" src="img/mark-prison.jpeg" data-tema="tema-prison" alt="Mark Prison">
-          <img role="listitem" src="img/mark-viltrumite-white.jpeg" data-tema="tema-viltrumite" alt="Mark Viltrumite">
-          <img role="listitem" src="img/mark-with-the-mustache.jpeg" data-tema="tema-mark-with-the-mustache"
-            alt="Mark with mustache">
-          <img role="listitem" src="img/mark-mohawk.jpeg" data-tema="tema-mohawk" alt="Mark Mohawk">
-          <img role="listitem" src="img/mark-flaxan.jpeg" data-tema="tema-flaxan" alt="Mark Flaxan">
-          <img role="listitem" src="img/mark-omni.jpeg" data-tema="tema-omni" alt="Mark Omni">
+        <div class="carousel" role="list" tabindex="0" aria-label="Carrossel de variantes">
+
+          <img src="img/mark-classic.jpeg" data-tema="tema-classic" alt="Mark Classic">
+          <img src="img/mark-blue.jpeg" data-tema="tema-blue" alt="Mark Blue">
+          <img src="img/mark-no-goggles.jpeg" data-tema="tema-no-goggles" alt="Mark sem óculos">
+          <img src="img/mark-long-hair.jpeg" data-tema="tema-hair" alt="Mark cabelo longo">
+          <img src="img/mark-retro.jpeg" data-tema="tema-retro" alt="Mark Retro">
+          <img src="img/mark-classic-yellow.jpeg" data-tema="tema-classic-yellow" alt="Mark Classic Yellow">
+          <img src="img/mark-sheisty.jpeg" data-tema="tema-sheisty" alt="Mark Sheisty">
+          <img src="img/mark-sinister.jpeg" data-tema="tema-sinister" alt="Mark Sinister">
+          <img src="img/mark-dark.jpeg" data-tema="tema-dark" alt="Mark Dark">
+          <img src="img/mark-prison.jpeg" data-tema="tema-prison" alt="Mark Prison">
+          <img src="img/mark-viltrumite-white.jpeg" data-tema="tema-viltrumite" alt="Mark Viltrumite">
+          <img src="img/mark-with-the-mustache.jpeg" data-tema="tema-mark-with-the-mustache" alt="Mark com bigode">
+          <img src="img/mark-mohawk.jpeg" data-tema="tema-mohawk" alt="Mark Mohawk">
+          <img src="img/mark-flaxan.jpeg" data-tema="tema-flaxan" alt="Mark Flaxan">
+          <img src="img/mark-omni.jpeg" data-tema="tema-omni" alt="Mark Omni">
         </div>
       </div>
-      <div class="descricoes">
-        <p>Clique em um Mark Grayson (Invencível)</p>
+
+      <div class="footer-inline">
         <p>Henrique Aguiar / Sants Coder</p>
       </div>
+
+      <section class="variant-section" aria-hidden="true">
+
+        <div class="variant-content">
+
+          <div class="variant-image">
+            <img id="variantImage" src="" alt="">
+          </div>
+
+          <div class="variant-text">
+            <h2 id="variantTitle">Variant Title</h2>
+            <p id="variantDescription">
+              Variant description goes here.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
     </div>
   </main>
 
